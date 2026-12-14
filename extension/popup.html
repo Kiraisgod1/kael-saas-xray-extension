@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="mono">KX</span> Kael SaaS X-Ray</div>
+    <span id="quotaBadge" class="badge">10 free/day</span>
+  </header>
+  <main>
+    <button id="scanBtn">🔍 Scan Current Page</button>
+    <section id="results" class="hidden">
+      <div class="row"><strong>Tech Stack</strong><div id="stackList" class="chips"></div></div>
+      <div class="row"><strong>Prices Detected</strong><div id="priceList" class="chips"></div></div>
+      <div class="row"><strong>SEO &amp; Schema</strong><div id="seoInfo" class="small"></div></div>
+      <div class="row"><strong>Emails / Social</strong><div id="socialInfo" class="small"></div></div>
+      <div class="actions">
+        <button id="copyJson">Copy JSON</button>
+        <button id="dlCsv">Export CSV</button>
+      </div>
+    </section>
+    <section id="proBox" class="pro">
+      <strong>PRO Unlimited ($9/mo)</strong>
+      <p>Already donated via PayPal or USDT TRC20? Paste your PRO license key:</p>
+      <div class="pro-row">
+        <input id="proKey" placeholder="kael_pro_..." />
+        <button id="savePro">Activate</button>
+      </div>
+      <div class="links">
+        <a href="https://paypal.me/davidubai/9" target="_blank">PayPal $9</a> ·
+        <a href="https://kiraisgod1.github.io/kael-saas-xray-extension/" target="_blank">USDT / Docs</a>
+      </div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
