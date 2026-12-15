@@ -48,7 +48,11 @@ def build() -> None:
     manifest_base = json.load(open(os.path.join(EXT_DIR, "manifest.json"), encoding="utf-8"))
     manifest_ff = dict(manifest_base)
     manifest_ff["browser_specific_settings"] = {
-        "gecko": {"id": "kael-saas-xray@tecnoemprende.dev", "strict_min_version": "109.0"}
+        "gecko": {
+            "id": "kael-saas-xray@tecnoemprende.dev",
+            "strict_min_version": "140.0",
+            "data_collection_permissions": {"required": ["none"]},
+        }
     }
     ff_zip = os.path.join(DIST_DIR, "kael-saas-xray-firefox.zip")
     with zipfile.ZipFile(ff_zip, "w", zipfile.ZIP_DEFLATED) as zf:
