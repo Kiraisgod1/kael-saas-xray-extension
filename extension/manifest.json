@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Kael SaaS X-Ray — Tech Stack, Pricing & SEO Inspector",
+  "name": "Kael SaaS X-Ray: Tech & Pricing Inspector",
   "version": "1.0.0",
   "description": "1-click inspector for any SaaS website: extracts prices, tech stack (Next.js, Stripe, Supabase, Cloudflare), SEO tags, and JSON/CSV export.",
   "permissions": ["activeTab", "scripting", "storage"],
